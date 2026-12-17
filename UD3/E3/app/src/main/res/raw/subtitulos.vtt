@@ -1,0 +1,22 @@
+WEBVTT - Subtitulos en espanol para video_prueba.mp4
+
+00:00.000 --> 00:03.000
+Hola, este es el video local de prueba.
+
+00:03.000 --> 00:06.000
+Reproducido con Media3 ExoPlayer desde res/raw.
+
+00:06.000 --> 00:09.000
+Pulsa Siguiente para ver el video en red.
+
+00:09.000 --> 00:12.000
+Pulsa Anterior para volver a este video.
+
+00:12.000 --> 00:15.000
+Gira la pantalla: continua en el mismo punto.
+
+00:15.000 --> 00:20.000
+Los subtitulos vienen de subtitulos.vtt (WebVTT).
+
+00:20.000 --> 00:30.000
+Fin de la demo de subtitulos en espanol.
