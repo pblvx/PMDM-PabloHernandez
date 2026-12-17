@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">E4 Grabadora</string>
+    <string name="grabar">Grabar</string>
+    <string name="parar">Parar</string>
+    <string name="escuchar">Escuchar la última nota</string>
+    <string name="sin_permiso">Sin permiso de micrófono: no se puede grabar (la app no se cierra)</string>
+    <string name="grabacion_corta">Grabación demasiado corta</string>
+</resources>
