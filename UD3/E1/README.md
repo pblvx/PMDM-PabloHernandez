@@ -3,7 +3,7 @@
 Ejercicio E1 de la UD3: una botonera de efectos con SoundPool y una pista de
 música con MediaPlayer, en Java (sin Kotlin).
 
-![Captura E1](captura.png)
+<img src="captura.png" alt="Captura del ejercicio" width="300">
 
 ## Niveles completados
 

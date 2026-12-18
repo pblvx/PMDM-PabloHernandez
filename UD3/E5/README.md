@@ -6,7 +6,7 @@ escala de grises, la rota, compara formatos de compresión y la guarda en la
 galería. Se mantiene el diseño base de la demo (imagen arriba, información
 debajo y controles), adaptado a los controles del ejercicio.
 
-![Captura E5](captura.png)
+<img src="captura.png" alt="Captura del ejercicio" width="300">
 
 ## Niveles completados
 
@@ -46,9 +46,9 @@ Imagen actual: ____ x ____ px · Calidad JPEG/WebP: ____
 
 | Formato | KB | ms |
 | --- | --- | --- |
-| JPEG |  |  |
-| PNG |  |  |
-| WebP |  |  |
+| JPEG |63|12|
+| PNG |1389|309|
+| WebP |67|78|
 
 _Nota: PNG es sin pérdida e ignora la calidad (100); por eso suele ocupar
 mucho más. JPEG y WebP sí dependen de la calidad elegida._

@@ -4,7 +4,7 @@ Ejercicio E2 de la UD3: un reproductor con `MediaPlayer` en Java (sin Kotlin)
 que reproduce una lista circular de pistas, con barra de progreso, gestión
 de errores y un disco que gira mientras suena.
 
-![Captura E2](captura.png)
+<img src="captura.png" alt="Captura del ejercicio" width="300">
 
 ## Niveles completados
 

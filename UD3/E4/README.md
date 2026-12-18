@@ -4,7 +4,7 @@ Ejercicio E4 de la UD3: una grabadora de notas de voz con `MediaRecorder`
 en Java (sin Kotlin). Reutiliza como referencia el patrón de permisos de la
 demo de cámara de esta misma carpeta (`ActivityResultContracts.RequestPermission`).
 
-![Captura E4](captura.png)
+<img src="captura.png" alt="Captura del ejercicio" width="300">
 
 ## Niveles completados
 

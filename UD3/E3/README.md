@@ -4,7 +4,7 @@ Ejercicio E3 de la UD3: un reproductor de vídeo con Media3 ExoPlayer en Java
 (sin Kotlin), con un vídeo local y otro en red, subtítulos y recuperación de
 errores.
 
-![Captura E3](captura.png)
+<img src="captura.png" alt="Captura del ejercicio" width="300">
 
 ## Configuración
 
